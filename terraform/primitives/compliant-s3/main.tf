@@ -88,7 +88,7 @@ resource "aws_s3_bucket_public_access_block" "primary" {
   restrict_public_buckets = true
 }
 
-# AU-3 / AU-6: Content of audit records + audit review.
+# AU-3: Content of audit records + audit review.
 
 # creates a second bucket to hold access logs
 resource "aws_s3_bucket" "log" {
