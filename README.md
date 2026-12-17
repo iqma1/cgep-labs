@@ -30,4 +30,3 @@
 - AC-3 (Enforcing access): both buckets are blocked from public view.
 - CM-6 (Configuration settings): standard tags enabled on all buckets, and versioning is enabled on data bucket only
 - AU-3 (Content of audit records): logs who accesses the data bucket: who, what, and when
-- AU-6: (Audit record review, analysis, and reporting): logs are added to a separate bucket, available for review
