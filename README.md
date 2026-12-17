@@ -4,7 +4,7 @@
 ## Labs 
 | Lab | What I built | NIST 800-53 controls |
 |---|---|---|
-| [2.3](terraform/primitives/compliant-s3/) | Compliant S3 bucket with access logging | SC-28, AC-3, CM-6, AU-3, AU-6 |
+| [2.3](terraform/primitives/compliant-s3/) | Compliant S3 bucket with access logging | SC-28, AC-3, CM-6, AU-3 |
 
 
 ## Lab 2.3 - Building My First Compliant Resource (AWS S3)
